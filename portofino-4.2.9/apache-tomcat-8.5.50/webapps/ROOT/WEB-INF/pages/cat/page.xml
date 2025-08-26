@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<page title="cat" description="cat" id="r6jbs05w1tvabygazgodutcvu">
+    <layout template="default">
+        <childPages/>
+    </layout>
+    <detailLayout template="default">
+        <childPages>
+            <childPage showInNavigation="true" name="doc"/>
+        </childPages>
+    </detailLayout>
+    <permissions/>
+</page>

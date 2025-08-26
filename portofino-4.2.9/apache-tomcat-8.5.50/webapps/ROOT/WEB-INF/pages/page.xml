@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<page title="Portofino4" description="portofino 4" navigationRoot="GHOST_ROOT" id="root">
+    <layout template="default">
+        <childPages>
+            <childPage showInNavigation="true" name="welcome"/>
+            <childPage showInNavigation="true" name="samples"/>
+            <childPage showInNavigation="false" name="login"/>
+            <childPage showInNavigation="true" name="calendar-docsdb"/>
+            <childPage showInNavigation="true" name="cat"/>
+            <childPage showInNavigation="true" name="user_groups"/>
+            <childPage showInNavigation="true" name="users"/>
+            <childPage showInNavigation="true" name="ejemplo"/>
+            <childPage showInNavigation="true" name="ejemplo2"/>
+        </childPages>
+    </layout>
+    <detailLayout template="default">
+        <childPages/>
+    </detailLayout>
+    <permissions>
+        <group level="VIEW" name="all"/>
+    </permissions>
+</page>

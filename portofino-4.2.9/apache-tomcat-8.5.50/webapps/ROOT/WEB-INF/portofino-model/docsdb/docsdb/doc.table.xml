@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<table tableName="doc">
+    <annotations/>
+    <columns>
+        <column columnName="id" columnType="INT" length="10" jdbcType="4" autoincrement="true" nullable="false">
+            <annotations/>
+        </column>
+        <column columnName="title" columnType="VARCHAR" length="100" jdbcType="12" autoincrement="false" nullable="false">
+            <annotations/>
+        </column>
+        <column columnName="descr" columnType="TEXT" length="65535" jdbcType="-1" autoincrement="false" nullable="true">
+            <annotations>
+                <annotation type="com.manydesigns.elements.annotations.Multiline">
+                    <value>true</value>
+                </annotation>
+            </annotations>
+        </column>
+        <column columnName="date" columnType="DATETIME" jdbcType="93" autoincrement="false" nullable="true">
+            <annotations/>
+        </column>
+        <column columnName="file" columnType="VARCHAR" length="100" jdbcType="12" autoincrement="false" nullable="true">
+            <annotations/>
+        </column>
+        <column columnName="status" columnType="ENUM('ARCH', 'PUB', 'NEW')" jdbcType="1111" autoincrement="false" nullable="true">
+            <annotations/>
+        </column>
+        <column columnName="cat_id" columnType="INT" length="10" jdbcType="4" autoincrement="false" nullable="true">
+            <annotations/>
+        </column>
+    </columns>
+    <foreignKeys>
+        <foreignKey toTable="cat" toSchema="docsdb" onUpdate="importedKeyRestrict" onDelete="importedKeySetNull" name="doc_ibfk_1" toDatabase="docsdb" hql="from cat">
+            <references>
+                <reference fromColumn="cat_id" toColumn="id"/>
+            </references>
+        </foreignKey>
+    </foreignKeys>
+    <primaryKey primaryKeyName="PRIMARY">
+        <column columnName="id"/>
+    </primaryKey>
+    <selectionProviders/>
+</table>
